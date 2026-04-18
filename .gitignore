@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Секреты и локальные настройки (пример окружения можно держать как .env.example)
+.env
+.env.*
+!.env.example
+
+# Pytest / покрытие
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+.hypothesis/
+
+# Node / фронтенд (после клона: cd frontend && npm ci — lock-файл в репозитории)
+node_modules/
+frontend/dist/
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# IDE / ОС
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Сборки Python
+*.egg-info/
+.eggs/
+dist/
+build/
